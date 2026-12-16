@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foto Gallery - Home</title>
+    <link rel="stylesheet" href="CSS/main.css">
+    <script src="JS/script.js" defer></script>
+</head>
+
+<body>
+    <main class="page">
+        <header>
+            <div class="heading">
+                <h1>Foto Gallery</h1>
+                <p>Find photos by category</p>
+            </div>
+        </header>
+
+        <div class="search-area">
+            <input
+                type="text"
+                id="search"
+                placeholder="Search photos or hashtags..."
+            >
+        </div>
+
+        <section>
+            <h2>Photos</h2>
+
+            <div class="gallery">
+
+                <article class="photo-card" data-name="nature">
+                    <img src="img/nature.jpg" alt="Nature">
+                    <p>#nature</p>
+                </article>
+
+                <article class="photo-card" data-name="people">
+                    <img src="img/people.jpg" alt="People">
+                    <p>#people</p>
+                </article>
+
+                <article class="photo-card" data-name="sport">
+                    <img src="img/sport.avif" alt="Sport">
+                    <p>#sport</p>
+                </article>
+
+                <article class="photo-card" data-name="travel">
+                    <img src="img/travel.jpg" alt="Travel">
+                    <p>#travel</p>
+                </article>
+
+                <article class="photo-card" data-name="motorcycles">
+                    <img src="img/motorcycles.jpg" alt="Motorcycles">
+                    <p>#motorcycles</p>
+                </article>
+
+                <article class="photo-card" data-name="city">
+                    <img src="img/city.jpg" alt="City">
+                    <p>#city</p>
+                </article>
+
+                <article class="photo-card" data-name="cars">
+                    <img src="img/cars.jpg" alt="Cars">
+                    <p>#cars</p>
+                </article>
+
+                <article class="photo-card" data-name="animals">
+                    <img src="img/animals.jpg" alt="Animals">
+                    <p>#animals</p>
+                </article>
+
+            </div>
+
+            <p id="no-results">No photos found.</p>
+        </section>
+
+    </main>
+</body>
+</html>
